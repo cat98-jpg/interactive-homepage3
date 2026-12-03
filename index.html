@@ -8,7 +8,7 @@
 .hotspot:hover,.hotspot.active,.hotspot:focus{fill:rgba(255,200,85,.14);stroke:#ffdc86;filter:drop-shadow(0 0 7px #f8bf59);outline:none}
 .popup{position:absolute;z-index:5;min-width:130px;max-width:250px;padding:10px 16px;text-align:center;line-height:1.25;color:#fbe9c5;background:rgba(25,18,12,.96);border:2px solid #e7bb61;border-radius:9px;box-shadow:0 0 12px #7d542b,0 8px 25px #0007;pointer-events:none;opacity:0;visibility:hidden;transform:translate(-50%,-100%) translateY(-8px);transition:opacity .15s,transform .15s,visibility .15s}
 .popup.show{opacity:1;visibility:visible;transform:translate(-50%,-100%)}
-.label{font-size:18px;white-space:nowrap}
+.label{font-size:18px;white-space:normal;overflow-wrap:break-word}
 .portrait{width:245px;max-width:32%}.portrait img{display:block;width:100%;max-height:260px;object-fit:cover;margin-top:9px;border:1px solid #e7bb61}
 #clockTime{font-size:25px;margin-top:6px}#clockDate{font-size:12px;margin-top:3px}
 @media(max-width:700px){.popup{padding:6px 8px;min-width:95px}.label{font-size:13px}.portrait{width:160px;max-width:35%}.portrait img{max-height:165px}#clockTime{font-size:17px}}
@@ -28,10 +28,10 @@
 <a href="https://sites.google.com/students.uwf.edu/trieskeyeportfolio/artifact-3?authuser=0" target="_blank" rel="noopener noreferrer"><polygon class="hotspot" data-key="future2" points="1364,827 1358,852 1242,951 1020,778 1035,731 1087,774 1267,903"/></a>
 </svg>
 <div class="popup" id="pop-clock" style="left:64.84807%;top:47.88214%"><div class="label">Current Time</div><div id="clockTime"></div><div id="clockDate"></div></div>
-<div class="popup" id="pop-inquiry" style="left:49.03315%;top:66.66667%"><div class="label">Inquiry Essay</div></div>
-<div class="popup" id="pop-micro" style="left:61.94751%;top:59.39227%"><div class="label">Micro Memoir</div></div>
+<div class="popup" id="pop-inquiry" style="left:49.03315%;top:66.66667%"><div class="label">Student Veterans and a Sense of Belonging</div></div>
+<div class="popup" id="pop-micro" style="left:61.94751%;top:59.39227%"><div class="label">The Mentor and I</div></div>
 <div class="popup" id="pop-reflections" style="left:14.15746%;top:62.24678%"><div class="label">Reflections</div></div>
-<div class="popup" id="pop-future1" style="left:38.32873%;top:52.30203%"><div class="label">Argument Essay</div></div>
+<div class="popup" id="pop-future1" style="left:38.32873%;top:52.30203%"><div class="label">A Case to Escambia for Roundabouts</div></div>
 <div class="popup portrait" id="pop-author" style="left:82.87293%;top:48.06630%"><div class="label">The Author</div><img src="author.jpg" alt="Author portrait"></div>
 <div class="popup" id="pop-artifact1" style="left:82.52762%;top:58.19521%"><div class="label">Reflecting Past</div></div>
 <div class="popup" id="pop-artifact2" style="left:85.29006%;top:59.85267%"><div class="label">Inquiry Exercise</div></div>
